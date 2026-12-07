@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151a20">
+  <title>AI 商品审核官 · 交互演示</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>AI 商品审核官</h1>
+    <span>交互演示 · 自建案例</span>
+  </header>
+  <main>
+    <p id="loading" role="status">正在载入审核案例</p>
+    <div class="workspace" id="workspace" hidden>
+      <section class="panel task" aria-labelledby="task-heading">
+        <h2 id="task-heading">任务与规则</h2>
+        <p class="case-name">可充电桌面灯</p>
+        <dl class="specs">
+          <div><dt>申报最长边</dt><dd id="dimensions"></dd></div>
+          <div><dt>申报型号</dt><dd id="model"></dd></div>
+          <div><dt>审核基准日</dt><dd id="review-date"></dd></div>
+        </dl>
+        <label for="version">任务指定版本</label>
+        <select id="version"><option value="3.0">演示规则 3.0</option><option value="3.1">演示规则 3.1</option></select>
+        <p class="hint">切换任务版本，查看同一套材料的结论变化。</p>
+        <button id="export" class="download" type="button">导出任务记录</button>
+      </section>
+
+      <section class="panel results" aria-labelledby="results-heading">
+        <h2 id="results-heading">审核结果</h2>
+        <div id="verdicts" role="status" aria-live="polite"></div>
+        <div class="reason-links">
+          <p class="hint">点选理由，定位原图</p>
+          <div id="evidence-links"></div>
+        </div>
+        <details class="guard">
+          <summary>版本变更保护</summary>
+          <p class="hint">将 3.0 的附签门槛从 125 mm 调至 105 mm，对照当前任务的已验证结论。</p>
+          <button type="button" id="try-guard">试跑候选规则</button>
+          <p id="guard-result" role="status"></p>
+        </details>
+      </section>
+
+      <section class="panel evidence" aria-labelledby="evidence-heading">
+        <h2 id="evidence-heading">原图证据</h2>
+        <div class="material-controls">
+          <label for="material">查看材料</label>
+          <select id="material"><option value="demo-package">包装 · 第 1 页</option><option value="demo-proof">关联证明 · 第 1 页</option></select>
+        </div>
+        <div class="focus-bar">
+          <p id="focus" aria-live="polite"></p>
+          <button id="show-all" type="button" hidden>显示本页全部框</button>
+        </div>
+        <div class="legend" aria-label="证据框图例"><span class="rule">规则引用区域</span><span class="field">字段定位</span></div>
+        <figure class="material-frame">
+          <img id="image" alt="自建审核材料">
+          <div id="boxes" aria-hidden="true"></div>
+        </figure>
+        <p class="readout" id="source"></p>
+      </section>
+    </div>
+    <footer id="provenance" hidden>示例图片和规则为自建。浏览器用本地 OCR 实跑记录重新执行演示规则。</footer>
+  </main>
+</body>
+</html>

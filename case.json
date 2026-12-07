@@ -1,0 +1,124 @@
+{
+  "audit_unit_id": "synthetic-lamp-112",
+  "declared_model": "LT-245",
+  "dimensions_mm": 112,
+  "review_date": "2030-05-19",
+  "rule_versions": {
+    "3.0": 125,
+    "3.1": 95
+  },
+  "source_ocr_trace_id": "6929b57a81c74a40bd578802d26472ea",
+  "materials": [
+    {
+      "page": 1,
+      "path": "demo-package.png",
+      "id": "demo-package"
+    },
+    {
+      "page": 1,
+      "path": "demo-proof.png",
+      "id": "demo-proof"
+    }
+  ],
+  "evidence": [
+    {
+      "bbox": [
+        0.558929,
+        0.423288,
+        0.942857,
+        0.645205
+      ],
+      "material_id": "demo-package",
+      "fact": "可见包装或附签标签",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.580357,
+        0.453425,
+        0.746429,
+        0.50274
+      ],
+      "material_id": "demo-package",
+      "fact": "型号：LT-245",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.583036,
+        0.557534,
+        0.876786,
+        0.59726
+      ],
+      "material_id": "demo-package",
+      "fact": "材料编号：LAB-482619",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.403571,
+        0.419178,
+        0.561607,
+        0.649315
+      ],
+      "material_id": "demo-package",
+      "fact": "附签与外包装之间存在连续连接线",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.066964,
+        0.19589,
+        0.933929,
+        0.805479
+      ],
+      "material_id": "demo-proof",
+      "fact": "可见关联证明记录",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.108036,
+        0.263014,
+        0.402679,
+        0.308219
+      ],
+      "material_id": "demo-proof",
+      "fact": "材料编号：LAB-482619",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.108036,
+        0.386301,
+        0.327679,
+        0.426027
+      ],
+      "material_id": "demo-proof",
+      "fact": "覆盖型号：LT-245",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.108929,
+        0.509589,
+        0.422321,
+        0.553425
+      ],
+      "material_id": "demo-proof",
+      "fact": "有效起始日：2030-01-01",
+      "page_index": 1
+    },
+    {
+      "bbox": [
+        0.108036,
+        0.632877,
+        0.422321,
+        0.676712
+      ],
+      "material_id": "demo-proof",
+      "fact": "有效截止日：2030-12-31",
+      "page_index": 1
+    }
+  ]
+}
